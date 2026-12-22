@@ -1,0 +1,19 @@
+Model: advanced
+Test samples: 7178
+Test accuracy: 65.60%
+Macro F1: 0.6307
+Weighted F1: 0.6480
+
+              precision    recall  f1-score   support
+
+       angry     0.5982    0.5626    0.5799       958
+     disgust     0.5920    0.6667    0.6271       111
+        fear     0.5375    0.3643    0.4342      1024
+       happy     0.8433    0.8709    0.8569      1774
+     neutral     0.5546    0.7080    0.6220      1233
+         sad     0.5669    0.4892    0.5252      1247
+    surprise     0.7121    0.8363    0.7692       831
+
+    accuracy                         0.6560      7178
+   macro avg     0.6292    0.6426    0.6307      7178
+weighted avg     0.6503    0.6560    0.6480      7178

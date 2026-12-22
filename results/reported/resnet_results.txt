@@ -1,0 +1,19 @@
+Model: resnet
+Test samples: 7178
+Test accuracy: 69.36%
+Macro F1: 0.6819
+Weighted F1: 0.6914
+
+              precision    recall  f1-score   support
+
+       angry     0.5983    0.6451    0.6208       958
+     disgust     0.7978    0.6396    0.7100       111
+        fear     0.6053    0.4912    0.5423      1024
+       happy     0.8751    0.8850    0.8800      1774
+     neutral     0.6290    0.6821    0.6545      1233
+         sad     0.5620    0.5485    0.5552      1247
+    surprise     0.7891    0.8327    0.8103       831
+
+    accuracy                         0.6936      7178
+   macro avg     0.6938    0.6749    0.6819      7178
+weighted avg     0.6919    0.6936    0.6914      7178

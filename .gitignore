@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environments
+.venv/
+venv/
+
+# macOS
+.DS_Store
+
+# Environment variables
+.env
+.env.*
+
+# Dataset
+data/train/
+data/test/
+
+# Model checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Backups
+models/backups/
+# Newly generated experiment outputs (archived reports live in results/reported)
+models/*.csv
+models/*.png
+models/*results.txt
+.pytest_cache/

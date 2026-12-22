@@ -1,0 +1,19 @@
+Model: augmented
+Test samples: 7178
+Test accuracy: 60.96%
+Macro F1: 0.5567
+Weighted F1: 0.6016
+
+              precision    recall  f1-score   support
+
+       angry     0.5056    0.5146    0.5101       958
+     disgust     0.7568    0.2523    0.3784       111
+        fear     0.4657    0.2920    0.3589      1024
+       happy     0.8095    0.8478    0.8282      1774
+     neutral     0.5451    0.6123    0.5768      1233
+         sad     0.4685    0.5245    0.4949      1247
+    surprise     0.7266    0.7738    0.7494       831
+
+    accuracy                         0.6096      7178
+   macro avg     0.6111    0.5453    0.5567      7178
+weighted avg     0.6048    0.6096    0.6016      7178

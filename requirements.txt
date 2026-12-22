@@ -1,0 +1,10 @@
+torch
+torchvision
+opencv-python==4.11.0.86
+numpy
+Pillow
+matplotlib
+scikit-learn
+streamlit
+streamlit-webrtc
+av
